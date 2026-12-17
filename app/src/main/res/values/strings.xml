@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">News Cast</string>
+    <string name="accessibility_service_label">News Cast WhatsApp Send Helper (Optional)</string>
+    <string name="accessibility_service_description">Optional helper that only looks for WhatsApp\'s Send button within 30 seconds after News Cast starts a bulletin share. It never reads messages or collects personal data.</string>
+</resources>
